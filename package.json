@@ -1,0 +1,24 @@
+{
+  "name": "@chensy/prismux-plugin-feishu-bridge",
+  "version": "0.3.1",
+  "private": true,
+  "type": "module",
+  "description": "Feishu (Lark) IM bridge plugin for Prismux Chief.",
+  "main": "./dist/index.mjs",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./daemon": "./dist/index.mjs"
+  },
+  "engines": {
+    "prismux": ">=0.2.5-0 <0.3.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pack": "node scripts/pack.mjs",
+    "install-plugin": "node scripts/install.mjs"
+  },
+  "dependencies": {
+    "@larksuiteoapi/node-sdk": "^1.77.0",
+    "esbuild": "^0.28.2"
+  }
+}

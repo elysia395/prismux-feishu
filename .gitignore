@@ -1,0 +1,9 @@
+node_modules/
+dist/
+out/
+tmp/
+config.json
+config.json.imported
+runtime-marker.json
+*.log
+.DS_Store
